@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add yourself to the directory
+    url: https://github.com/local-llm-net/talent/blob/main/JOINING.md
+    about: Open a pull request that adds people/<your-username>.md.
+  - name: Questions
+    url: https://github.com/orgs/local-llm-net/discussions
+    about: Ask in local-llm-net Discussions.
