@@ -13,6 +13,7 @@ Everyone listed here has had at least one pull request merged in a public [local
 <!-- directory:start -->
 | | Who | What they do | Availability | Areas | Merged PRs |
 |---|---|---|---|---|---|
+| <img src="https://github.com/pcaarvalho.png?size=96" width="40" height="40" alt="pcaarvalho"> | [Pedro Neto](people/pcaarvalho.md) · [@pcaarvalho](https://github.com/pcaarvalho)<br>UTC-3 | Founder of Scrokroad \| AI infrastructure, LLM gateways and inference APIs | Open to offers<br>consulting, contract, collaboration · remote | LLM gateways, inference APIs, tool calling, streaming, Rust, Python, TypeScript | [2](https://github.com/search?q=org%3Alocal-llm-net+is%3Apublic+is%3Apr+is%3Amerged+author%3Apcaarvalho&type=pullrequests) |
 | <img src="https://github.com/suirindo.png?size=96" width="40" height="40" alt="suirindo"> | [Tomohiro Iida](people/suirindo.md) · [@suirindo](https://github.com/suirindo)<br>Kyoto, Japan, UTC+9 | Local AI integration and mobile build checks \| CEO, Netsujo Inc. | Open to offers<br>contract, consulting, research, collaboration · remote | local AI, Android, iOS, build validation | [2](https://github.com/search?q=org%3Alocal-llm-net+is%3Apublic+is%3Apr+is%3Amerged+author%3Asuirindo&type=pullrequests) |
 <!-- directory:end -->
 
